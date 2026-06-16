@@ -1,0 +1,6 @@
+{
+  "name": "VEKTOR AI RESUME SCANNER",
+  "description": "An advanced AI-powered resume scanner and job alignment analyzer supporting PDF, and text parsing for technical roles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
